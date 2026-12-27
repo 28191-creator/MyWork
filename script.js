@@ -178,3 +178,13 @@ window.addEventListener("pageshow", function (event) {
         window.location.reload();
     }
 });
+
+// ในฟังก์ชัน updateShowcase(index) ตรงบรรทัด else ให้เพิ่ม rel="noopener noreferrer"
+// linkEl.setAttribute("rel", "noopener noreferrer");
+
+// ป้องกันมือถือ/In-App Browser จำหน้าเก่าค้างไว้ (bfcache)
+window.addEventListener("pageshow", function (event) {
+    if (event.persisted || (performance.getEntriesByType("navigation")[0]?.type === "back_forward")) {
+        window.location.reload();
+    }
+});

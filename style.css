@@ -894,3 +894,32 @@ footer {
         background: rgba(24, 16, 40, 0.88);
     }
 }
+
+/* ขยายขนาด UI บนหน้าจอคอมพิวเตอร์ให้ใหญ่และชัดเจนขึ้น */
+@media (min-width: 1025px) {
+    .hero-container,
+    .all-works,
+    .footer-content {
+        max-width: 1480px;
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+    .navbar {
+        padding: 1.2rem 4%;
+    }
+    .logo {
+        font-size: 1.85rem;
+    }
+    .title {
+        font-size: clamp(3.2rem, 4.8vw, 4.6rem);
+    }
+    .description {
+        font-size: 1.1rem;
+    }
+    .mockup-body {
+        height: 390px;
+    }
+    .program-thumb {
+        height: 230px;
+    }
+}
