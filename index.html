@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyWork - Portfolio & Web Showcase</title>
+    <!-- เพิ่มโลโก้เป็นไอคอนบนแท็บเบราว์เซอร์ (Favicon) -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <!-- ฟอนต์ Google Fonts: Prompt และ Space Grotesk -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- แสงฟุ้งพื้นหลัง -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="brand-group">
+            <a href="#featured" class="logo-link">
+                <img src="logo.png" alt="MyWork Logo" class="site-logo">
+                <div class="logo">My<span>Work</span>.</div>
+            </a>
+            <span class="author-badge">By : Siriwat - Chaitan (Title)</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#featured" class="active">Showcase</a>
+            <a href="#all-works">All Projects</a>
+            <a href="#contact">Contact</a>
+            <a href="https://www.instagram.com/siriwat_title/" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                <img src="https://img.magnific.com/premium-vector/instagram-vector-logo-icon-social-media-logotype_901408-392.jpg?semt=ais_hybrid&w=740&q=80" alt="IG Logo" class="ig-icon">
+                <span>IG : siriwat_title</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main Hero / Showcase Section -->
+    <main class="hero-container" id="featured">
+        <!-- แถบตัวเลขบอกลำดับงานด้านซ้าย -->
+        <aside class="side-indicator">
+            <div class="dot-nav" id="dotNav">
+                <button class="dot active" data-index="0">01</button>
+                <button class="dot" data-index="1">02</button>
+                <button class="dot" data-index="2">03</button>
+            </div>
+            <div class="line"></div>
+            <span class="vertical-text">SCROLL / SELECT</span>
+        </aside>
+
+        <!-- ฝั่งข้อความรายละเอียดโปรเจกต์ -->
+        <section class="hero-content">
+            <span class="badge" id="projectTag">E-COMMERCE UI</span>
+            <h1 class="title" id="projectTitle">Neon Store<br>Landing Page</h1>
+            <p class="description" id="projectDesc">
+                เว็บไซต์หน้าร้านค้าออนไลน์ที่เน้นดีไซน์ Dark Mode ผสมผสานแอนิเมชันลื่นไหล รองรับการใช้งานทุกหน้าจอ (Responsive) และระบบตะกร้าสินค้าเบื้องต้น
+            </p>
+            
+            <div class="tech-stack" id="projectTech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+            </div>
+
+            <!-- ใช้แท็ก <a> เป็นปุ่มกดไปยังเว็บไซต์ที่สร้างขึ้น -->
+            <div class="action-group">
+                <a href="https://example.com/neon-store" target="_blank" rel="noopener noreferrer" class="btn-primary" id="projectLink">
+                    เข้าชมเว็บไซต์ <span class="arrow">→</span>
+                </a>
+                <a href="#all-works" class="btn-secondary">ดูงานทั้งหมด</a>
+            </div>
+        </section>
+
+        <!-- ฝั่งภาพ Preview / Mockup -->
+        <section class="hero-visual">
+            <div class="mockup-card" id="mockupCard">
+                <div class="mockup-header">
+                    <span class="circle red"></span>
+                    <span class="circle yellow"></span>
+                    <span class="circle green"></span>
+                </div>
+                <div class="mockup-body" id="projectPreview">
+                    <div class="preview-placeholder">
+                        <h3 id="previewText">NEON STORE</h3>
+                        <p>Interactive Web Preview</p>
+                    </div>
+                </div>
+            </div>
+            <!-- ปุ่มเลื่อนซ้าย-ขวา -->
+            <div class="slider-controls">
+                <button id="prevBtn" aria-label="Previous">←</button>
+                <button id="nextBtn" aria-label="Next">→</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- ส่วนรวมผลงานทั้งหมด แยกเป็น Website และ Program C / C# / C++ -->
+    <section class="all-works" id="all-works">
+        <!-- หมวดที่ 1: Website -->
+        <div class="section-header">
+            <h2><span>Website</span></h2>
+            <p>รวมผลงานการพัฒนาเว็บไซต์ทั้งหมด กดที่ปุ่มเพื่อเปิดดูเว็บไซต์จริง</p>
+        </div>
+
+        <div class="work-grid">
+            <!-- Card 1 -->
+            <div class="work-card">
+                <div class="work-info">
+                    <span class="work-num">01</span>
+                    <h3>Triam-Jong</h3>
+                    <p>เว็บในวิชา การพัฒนาเว็บแอปพลิเคชัน ว30262 ชั้น ม.4/11 เขียนด้วย PHP และมีระบบฐานข้อมูล (Database)</p>
+                </div>
+                <a href="https://triam-jong.28191.workers.dev/home" target="_blank" rel="noopener noreferrer" class="card-link">
+                    เปิดดูเว็บ ↗
+                </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="work-card">
+                <div class="work-info">
+                    <span class="work-num">02</span>
+                    <h3>triamdod11-test</h3>
+                    <p>เว็บคอนเสิร์ตโรงเรียนเตรียมอุดมศึกษาน้อมเกล้า (ทดลอง) ประชาสัมพันธ์ข้อมูลและซื้อบัตร เขียนด้วย HTML CSS JS</p>
+                </div>
+                <a href="https://triamdod11-test.28191.workers.dev/" target="_blank" rel="noopener noreferrer" class="card-link">
+                    เปิดดูเว็บ ↗
+                </a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="work-card coming-soon-card">
+                <div class="work-info">
+                    <span class="work-num">03</span>
+                    <h3>เร็วๆ นี้...</h3>
+                    <p>กำลังพัฒนาอยู่ รอติดตามได้เลย! คำใบ้: <strong>Y2K</strong></p>
+                </div>
+                <a href="javascript:void(0)" class="card-link card-link-disabled">
+                    Coming Soon • Y2K
+                </a>
+            </div>
+        </div>
+
+        <!-- หมวดที่ 2: Program C / C# / C++ -->
+        <div class="section-header category-divider">
+            <h2>Program <span>C / C# / C++</span></h2>
+            <p>รวมไฟล์โปรแกรม (.zip) สามารถกดปุ่มดาวน์โหลดไปทดลองใช้งานได้ทันที</p>
+        </div>
+
+        <div class="work-grid">
+            <!-- Program 1 (ตัวอย่างแบบมีรูปภาพ) -->
+            <div class="work-card program-card">
+                <div class="program-thumb">
+                    <img src="mission-challenge_POP-32i.png" alt="mission-challenge_POP-32i preview">
+                </div>
+                <div class="work-info">
+                    <span class="work-num">01 • C / C# / C++</span>
+                    <h3>mission-challenge_POP-32i.zip</h3>
+                    <p>ไฟล์: <strong>mission-challenge_POP-32i.zip</strong></p>
+                </div>
+                <a href="mission-challenge_POP-32i.zip" download class="card-link download-link">
+                    ดาวน์โหลด .zip ↓
+                </a>
+            </div>
+
+            <!-- Program 2 -->
+            <div class="work-card program-card">
+                <div class="program-thumb">
+                    <img src="Intermediate-Robot_PTBOTAtomVX.png" alt="Intermediate-Robot_PTBOTAtomVX preview">
+                </div>
+                <div class="work-info">
+                    <span class="work-num">01 • C / C# / C++</span>
+                    <h3>Intermediate-Robot_PTBOTAtomVX.zip</h3>
+                    <p>ไฟล์: <strong>Intermediate-Robot_PTBOTAtomVX.zip</strong></p>
+                </div>
+                <a href="Intermediate-Robot_PTBOTAtomVX.zip" download class="card-link download-link">
+                    ดาวน์โหลด .zip ↓
+                </a>
+            </div>
+
+            <!-- Program 3 -->
+            <div class="work-card program-card">
+                <div class="program-thumb">
+                    <img src="micromouse2026_ESP32-S3-DevModule.png" alt="micromouse2026_ESP32-S3-DevModule preview">
+                </div>
+                <div class="work-info">
+                    <span class="work-num">03 • C / C# / C++</span>
+                    <h3>micromouse2026_ESP32-S3-DevModule.zip</h3>
+                    <p>ไฟล์: <strong>micromouse2026_ESP32-S3-DevModule.zip</strong></p>
+                </div>
+                <a href="micromouse2026_ESP32-S3-DevModule.zip" download class="card-link download-link">
+                    ดาวน์โหลด .zip ↓
+                </a>
+            </div>
+
+            <!-- Program 4 -->
+            <div class="work-card program-card">
+                <div class="program-thumb">
+                    <img src="smartdool_ESP32-DevKitc.png" alt="smartdool_ESP32-DevKitc preview">
+                </div>
+                <div class="work-info">
+                    <span class="work-num">03 • C / C# / C++</span>
+                    <h3>smartdool_ESP32-DevKitc.zip</h3>
+                    <p>ไฟล์: <strong>smartdool_ESP32-DevKitc.zip</strong></p>
+                </div>
+                <div class="card-actions">
+                    <a href="https://www.instagram.com/reel/DW7iZ28k0bz/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="card-link video-link">
+                        ▶ ดูคลิปวิดีโอ (IG) ↗
+                    </a>
+                    <a href="smartdool_ESP32-DevKitc.zip" download class="card-link download-link">
+                        ดาวน์โหลด .zip ↓
+                    </a>
+                </div>
+            </div>
+
+            <!-- Program 5 -->
+            <div class="work-card program-card">
+                <div class="program-thumb">
+                    <img src="micromouse2027-Round1_ESP32-S3-DevModule.png" alt="micromouse2027-Round1_ESP32-S3-DevModule preview">
+                </div>
+                <div class="work-info">
+                    <span class="work-num">03 • C / C# / C++</span>
+                    <h3>micromouse2027-Round1_ESP32-S3-DevModule.zip</h3>
+                    <p>ไฟล์: <strong>micromouse2027-Round1_ESP32-S3-DevModule.zip</strong></p>
+                </div>
+                <a href="micromouse2027-Round1_ESP32-S3-DevModule.zip" download class="card-link download-link">
+                    ดาวน์โหลด .zip ↓
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="logo.png" alt="MyWork Logo" class="footer-logo">
+                <p>© 2026 MyWork Portfolio • <strong>By : Siriwat - Chaitan (Title)</strong></p>
+            </div>
+            <a href="https://www.instagram.com/siriwat_title/" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                <img src="https://img.magnific.com/premium-vector/instagram-vector-logo-icon-social-media-logotype_901408-392.jpg?semt=ais_hybrid&w=740&q=80" alt="IG Logo" class="ig-icon">
+                <span>IG : siriwat_title ↗</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
