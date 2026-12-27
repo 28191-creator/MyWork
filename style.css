@@ -854,3 +854,43 @@ footer {
         padding: 0.85rem 1.2rem;
     }
 }
+
+/* ป้องกันหน้าเว็บค้าง/กระตุกเมื่อเปิดบนมือถือ */
+@media (max-width: 768px) {
+    /* 1. ปิด background-attachment: fixed เพราะทำให้เบราว์เซอร์มือถือค้าง */
+    html, body {
+        background-attachment: scroll !important;
+    }
+
+    /* 2. หยุดแอนิเมชันแสงลอยและลดความเบลอลงเพื่อลดภาระ GPU */
+    .glow-bg {
+        animation: none !important;
+        filter: blur(60px) !important;
+        opacity: 0.35 !important;
+        will-change: auto !important;
+    }
+
+    /* 3. ปิด backdrop-filter บนการ์ดและปุ่ม แล้วใช้พื้นหลังทึบขึ้นเล็กน้อยแทน */
+    .navbar,
+    .author-badge,
+    .badge,
+    .tech-stack span,
+    .btn-secondary,
+    .mockup-card,
+    .carousel-dots,
+    .slider-controls button,
+    .work-card,
+    footer {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+    }
+
+    .navbar {
+        background: rgba(14, 9, 24, 0.92);
+    }
+
+    .mockup-card,
+    .work-card {
+        background: rgba(24, 16, 40, 0.88);
+    }
+}
