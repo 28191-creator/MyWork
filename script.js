@@ -171,3 +171,10 @@ document.getElementById("prevBtn").addEventListener("click", () => {
 });
 
 updateShowcase(0);
+
+// ป้องกันเบราว์เซอร์จำหน้าเก่าค้างไว้ (bfcache) เมื่อกดย้อนกลับหรือเปิดใหม่
+window.addEventListener("pageshow", function (event) {
+    if (event.persisted) {
+        window.location.reload();
+    }
+});
